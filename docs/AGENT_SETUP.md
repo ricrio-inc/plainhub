@@ -43,9 +43,9 @@ plainhub doctor
 
 It changes nothing. Each line starts with `[ok]`, `[FIX]` or `[info]`. For each `[FIX]` line, follow its `Fix:` line, then run `plainhub doctor` again. If a fix says the person should do it themselves (for example installing Claude Code, signing in to Claude Code, or `plainhub auth`), ask them to do it and wait. When there is no `[FIX]` line, it ends with `Ready.`
 
-## 4. Ask which folder
+## 4. Confirm the folder
 
-Ask the person which folder they want to ask about (for example the clone of their notes repository). Claude Code started there can read everything in it, so suggest a project folder — not their home folder itself, and not a folder with secrets (`.env` files, keys).
+PlainHub asks people to open you in the folder they want to ask about, so suggest the current folder first: show its path and ask the person to confirm it, or to name another one (for example the clone of their notes repository). Claude Code started there can read everything in it, so it should be a project folder — not their home folder itself, and not a folder with secrets (`.env` files, keys). If the current folder is one of those, say so and ask which folder to use instead.
 
 ## 5. Tell the person how to start it
 

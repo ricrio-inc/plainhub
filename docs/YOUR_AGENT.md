@@ -29,7 +29,13 @@ From your phone, you also need a **private GitHub repository** that only you can
 
 ## On this PC
 
-You can also let your own Claude Code do steps 1 and 2 for you: see [Let Claude Code set it up](#let-claude-code-set-it-up).
+### Ask Claude Code
+
+The quickest way is to ask your own Claude Code to do steps 1 and 2 for you. In PlainHub, “Ask Claude Code” is at the top of the “On this PC” tab: click “Copy”, then in a terminal go to the folder you want to ask about, start Claude Code there, and paste the request.
+
+Claude Code checks what's missing with `plainhub doctor`, installs plainhub if needed, suggests the current folder and asks you to confirm it, and tells you the command to start the agent. Pick that folder with care, as in [step 2](#2-start-the-agent): not your home folder itself, and not a folder with secrets (`.env` files, keys). You run that command yourself, in your own terminal, and keep it open. Claude Code doesn't start the agent, and doesn't run `plainhub auth` or handle tokens. Then do [step 3](#3-connect-plainhub).
+
+Or do it yourself, with the steps below.
 
 ### 1. Install
 
@@ -78,12 +84,6 @@ Leave this terminal open. The agent answers only while it is running.
 The link names its folder's agent, so with two agents running (in two folders), each link connects to its own.
 
 You only connect once per browser. When you start the agent again later, PlainHub connects to it without a new link. The link stops working when you stop the agent; the next start shows a new one. Don't share the link: anyone with it can use this agent from a browser on this PC.
-
-### Let Claude Code set it up
-
-Instead of steps 1 and 2, you can ask your own Claude Code to do the setup. In the “On this PC” tab, open “Let Claude Code set it up”, click “Copy”, and paste the request into Claude Code in a terminal on this PC.
-
-Claude Code checks what's missing with `plainhub doctor`, installs plainhub if needed, asks you which folder to use, and tells you the command to start the agent. Pick that folder with care, as in [step 2](#2-start-the-agent): not your home folder itself, and not a folder with secrets (`.env` files, keys). You run that command yourself, in your own terminal, and keep it open. Claude Code doesn't start the agent, and doesn't run `plainhub auth` or handle tokens. Then do [step 3](#3-connect-plainhub).
 
 ## From your phone
 
