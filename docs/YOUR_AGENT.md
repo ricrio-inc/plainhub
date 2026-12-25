@@ -214,7 +214,7 @@ Open PlainHub in Chrome or Edge on your PC. On a phone, use [From your phone](#f
 
 > No agent found on this PC. Run `plainhub agent` in your folder first.
 
-> Your agent isn’t running. Start it with `plainhub agent` in your folder, then ask again.
+> Your agent isn’t running. Start it with `plainhub agent` in your folder, then try again.
 
 **On your phone?** The link works only in a browser on the same PC. Use [From your phone](#from-your-phone) and enter the mailbox repository name instead.
 

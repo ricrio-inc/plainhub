@@ -214,7 +214,7 @@ PC の Chrome か Edge で PlainHub を開いてください。スマホでは [
 
 > No agent found on this PC. Run `plainhub agent` in your folder first.
 
-> Your agent isn’t running. Start it with `plainhub agent` in your folder, then ask again.
+> Your agent isn’t running. Start it with `plainhub agent` in your folder, then try again.
 
 **スマホで開いていますか？** リンクが使えるのは、同じ PC のブラウザだけです。[スマホから聞く](#スマホから聞く) の手順で、郵便受けのリポジトリの名前を入れてください。
 
