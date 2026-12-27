@@ -101,7 +101,7 @@ There are two ways:
 
 ### Which models are available?
 
-You can choose from three models: Claude Opus, Sonnet, and Haiku (default). Switch between them with a single click in the settings.
+With your own API key, you can choose from Claude Haiku 5.5 (default), Haiku 4.5, Sonnet 5.6, and Opus 5.6. Switch between them with a single click under the message box or in Settings.
 
 ### Are there usage fees for the API?
 

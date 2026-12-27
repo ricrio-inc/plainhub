@@ -114,11 +114,12 @@ Execute GitHub-specific operations from the AI panel using natural language. No 
 
 | Model | Characteristics |
 |-------|----------------|
-| **Opus** | Highest performance. Best for advanced analysis and long-form writing |
-| **Sonnet** | Balanced. Best for code editing and complex suggestions |
-| **Haiku** (default) | Fast and low-cost. Best for everyday editing and simple questions |
+| **Opus 5.6** | Highest performance. Best for advanced analysis and long-form writing |
+| **Sonnet 5.6** | Balanced. Best for code editing and complex suggestions |
+| **Haiku 4.5** | Fast and low-cost |
+| **Haiku 5.5** (default) | Fast, at the lowest cost. Best for everyday editing and simple questions |
 
-Switch between models with one click in the settings.
+With your own API key, switch between models with one click: press the name under the message box and pick one. **Model** in Settings does the same.
 
 ### Features
 
