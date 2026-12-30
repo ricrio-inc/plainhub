@@ -2,7 +2,7 @@
 
 This page is for an AI coding assistant (such as Claude Code) that a person asked to set up PlainHub's "Your agent" on their PC. "Your agent" lets the person ask their own Claude Code questions from the PlainHub AI panel (app.plainhub.dev), on this PC or from their phone. People can read the [setup guide](https://github.com/ricrio-inc/plainhub/blob/main/docs/YOUR_AGENT.md) instead.
 
-This page matches plainhub 1.8.5.
+This page matches plainhub 1.8.6.
 
 ## What you must not do
 
@@ -27,10 +27,10 @@ Node.js 18 or later is needed. If `node` is not found or is older, stop here and
 
 ## 2. Install
 
-The person installs `plainhub`, not you. If `plainhub --version` doesn't work, or shows a version older than 1.8.5, show them this command, ask them to run it in their own terminal, and wait until they say it is done:
+The person installs `plainhub`, not you. If `plainhub --version` doesn't work, or shows a version older than 1.8.6, show them this command, ask them to run it in their own terminal, and wait until they say it is done:
 
 ```text
-npm i -g plainhub@1.8.5
+npm i -g plainhub@1.8.6
 ```
 
 Then run `plainhub --version` again. If npm fails with a permission error (`EACCES`), tell the person that npm can't write to its global folder, that they don't need `sudo` for this, and that the npm docs explain how to fix it: https://docs.npmjs.com/resolving-eacces-permissions-errors-when-installing-packages-globally

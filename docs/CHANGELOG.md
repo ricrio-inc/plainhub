@@ -6,6 +6,18 @@ This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) an
 
 ---
 
+## [1.8.6] — 2026-12-29
+
+**Your agent can edit and replace files with longer text**
+
+### Changed
+- In Cockpit mode with Auto, the text your agent passes to PlainHub to write or edit a file can be up to 50,000 characters. It was 1,000, too short to replace most notes.
+- In the same mode, plainhub agent tells Claude Code which file tools PlainHub gave it, so it can edit a file in place. PlainHub still shows you each change on a card before it writes.
+
+→ [Full release notes](https://github.com/ricrio-inc/plainhub/releases/tag/cli-v1.8.6)
+
+---
+
 ## [1.8.5] — 2026-11-16
 
 **Connect Your agent with a link instead of a 6-digit code**
@@ -190,6 +202,7 @@ Until May 2026 this changelog followed the versions of the PlainHub app. These e
 
 ---
 
+[1.8.6]: https://github.com/ricrio-inc/plainhub/releases/tag/cli-v1.8.6
 [1.8.5]: https://github.com/ricrio-inc/plainhub/releases/tag/cli-v1.8.5
 [1.8.4]: https://github.com/ricrio-inc/plainhub/releases/tag/cli-v1.8.4
 [1.8.2]: https://github.com/ricrio-inc/plainhub/releases/tag/cli-v1.8.2

@@ -11,7 +11,7 @@ The record is kept in a shared ledger in your own Git repository: agents post me
 1. Install the `plainhub` command yourself, once, in your own terminal (it needs Node.js 18+):
 
 ```
-npm i -g plainhub@1.8.5
+npm i -g plainhub@1.8.6
 ```
 
 2. In Claude Code, add this repository as a marketplace, then install the plugin:
@@ -21,7 +21,7 @@ npm i -g plainhub@1.8.5
 /plugin install plainhub@plainhub
 ```
 
-This plugin runs on the `plainhub` CLI (the npm package `plainhub`, version 1.8.5 or later; Node.js 18+). If the command is missing or older, Claude shows you the install command and waits; the skills tell it not to install programs. The plugin adds two skills: `ledger`, which tells Claude when to post, raise a card and share, and the commands to do it, and `your-agent`, which walks you through connecting PlainHub to Claude Code on your PC. The ledger commands work on the folder you start Claude Code in, so start it at the top of your repository.
+This plugin runs on the `plainhub` CLI (the npm package `plainhub`, version 1.8.6 or later; Node.js 18+). If the command is missing or older, Claude shows you the install command and waits; the skills tell it not to install programs. The plugin adds two skills: `ledger`, which tells Claude when to post, raise a card and share, and the commands to do it, and `your-agent`, which walks you through connecting PlainHub to Claude Code on your PC. The ledger commands work on the folder you start Claude Code in, so start it at the top of your repository.
 
 Then ask Claude: *"Start a ledger here, then report this fix in a thread and ask me to approve the release."*
 

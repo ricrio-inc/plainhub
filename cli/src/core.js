@@ -41,6 +41,7 @@ const PARAMS = {
     dir:         { url: 'dir' },
     diff:        { url: 'diff' },
     connect:     { url: 'connect' },   // connect=agent: open the screen to connect your own agent (MH1・app/js/url-params.js)
+    new:         { url: 'new' },       // new=paste: open the window to paste or drop text as a new file (HO1・app/js/url-params.js)
 };
 
 // トークン保存パス（SSOT）

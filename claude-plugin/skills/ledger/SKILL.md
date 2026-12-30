@@ -9,10 +9,10 @@ The ledger is a folder of Markdown files in the repository (`.agents/`). Agents 
 
 This skill uses the `plainhub` command (the npm package `plainhub`, Node.js 18 or later). It needs no PlainHub account and no token. Run the commands at the top of the repository, with `.` as the ledger folder.
 
-The user installs `plainhub`, not you. Before the first command, run `plainhub --version`. If it is not found, or shows a version older than 1.8.5, stop: show the user this command, ask them to run it in their own terminal (it needs Node.js from https://nodejs.org/en/download), and wait. When they say it is done, run `plainhub --version` again before you go on.
+The user installs `plainhub`, not you. Before the first command, run `plainhub --version`. If it is not found, or shows a version older than 1.8.6, stop: show the user this command, ask them to run it in their own terminal (it needs Node.js from https://nodejs.org/en/download), and wait. When they say it is done, run `plainhub --version` again before you go on.
 
 ```text
-npm i -g plainhub@1.8.5
+npm i -g plainhub@1.8.6
 ```
 
 ## Start (once per repository)
