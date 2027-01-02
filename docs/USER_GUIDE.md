@@ -160,7 +160,7 @@ Search across all your GitHub repositories in one place.
 ## Files and Folders
 
 ### Create a new file
-1. Click **＋ New** at the top of the sidebar (next to the repository name).
+1. Click **＋ New** at the top of the sidebar (just below the repository name).
 2. Choose **📄 New file**. A name box appears in the file list.
 3. Type a name such as `memo.md` and press Enter (without an extension, `.md` is added). The file is created as a commit in your repository and opens in the editor. Press Esc to cancel.
 
